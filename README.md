@@ -1,16 +1,25 @@
-## Hi there 👋
+# Good evening, I'm CleverRaven11
 
-<!--
-**CleverRaven11/CleverRaven11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer who is into woodworking and skiing
 
-Here are some ideas to get you started:
+I'm a cloud engineer. One more refactor. Writing from Espoo, Finland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Quick intro
+
+- 🔭 Currently building a parser for an obscure format
+- 🌱 Learning Latvian and Mandarin
+- ⚡ Loves traveling and kayaking
+- 🗣️ Learning English & Lithuanian
+
+## Things I build with
+
+- PHP, SQL & PostgreSQL, Julia, Scala, C
+
+## When I'm not coding
+
+- Loves space
+- Will happily debate editor themes
+
+## Languages
+
+- Mandarin & Greek speaker
